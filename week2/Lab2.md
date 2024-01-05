@@ -1,13 +1,51 @@
-## Assignment Digital Wallet
+## Digital Wallet
 
-Write a Wallet application where you can deposit and withdraw Cash.
-You will need the Money class you already wrote.
+Write a Wallet application where you can deposit and withdraw money.
+You will need the Money class you wrote last week.
 
-### Design Rule: Design for Extension
+### Design and Coding Guidelines
 
-In this application we have only Coin and Banknote as concrete subclasses of Cash.  But other forms of cash-equivalent are possible.  How about a Gift Certificate or Voucher with a monetary value?
+- **Classes Should Be Extensible**
+  In this implementation, the only kinds of Money are Coin and Banknote. However, there are other forms of money we might want to add in the future.  (How about Gift Certificate?)    
+   Write the `Wallet` class in a way that someone can deposit *any* kind of Money.  Wallet should *not* explicitly depend on "Coin" or "Banknote".
 
-So, do not write code that assumes the only kinds of Cash are Coin and Banknote.
+- **Depend on Abstractions not Concretions**
+  This is similar to the above. The Wallet should depend on the behavior of the abstraction (Money) not on the specific implementations (Coin and Banknote).
+
+- **Avoid Duplicate Code**
+  Any time you find that are writing the same code in two places, look for a way to reuse that code or extract it to a separate method, and call that method from all places where you need the code.
+
+- **Code Should Be Easy To Read**
+  Use the Python coding convention (PEP8). Use descriptive variable names and don't abbreviate.  OK to use short names for loop indices.
+
+- **Use Python Fluently**
+  Use the syntax you learned in Programming 1.    
+  Some examples:
+  ```python
+  # Sum the value of money objects in money_list -- Not Fluent.
+  total = 0
+  for m in money_list:
+      total += m.value
+  ```
+  More Fluent: Use a Python "*List Comprehension*" (create a new list from an existing list) and sum it.
+  ```python
+  # Sum the value of money objects in money_list
+  # This is called a "list comprehension"
+  total = sum(money.value for money in money_list)
+  ```
+  This function returns True if a number is even:
+  ```python
+  def is_even(value: int):
+      if value % 2 == 0:
+          return True
+      else:
+          return False
+  ```
+  Better:
+  ```python
+  def is_even(value: int):
+      return value % 2 == 0
+  ```
 
 
 ### 1. Write "subtraction" in the Money class
