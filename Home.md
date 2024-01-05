@@ -4,4 +4,4 @@ Programming exercise: [Money class](money)
 
 ## Week 2
 
-Lab: [Digital Wallet](Lab2.md)
+Lab: [Digital Wallet](Lab2)
