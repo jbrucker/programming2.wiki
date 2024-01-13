@@ -4,6 +4,13 @@ Draw this diagram on paper.
 
 Do your own work & please *do not* look at your neighbor's work.
 
+Class Diagram Quick Reference: <https://www.uml-diagrams.org/class-diagrams-overview.html>, but try to draw the diagram from memory.
+
+Hints:
+- don't close boxes until *after* you write the contents
+- leave a bit of space in the middle box
+- don't try to make it beautiful
+
 ---
 
 ### 1. Draw a UML Class Diagram of the code below
@@ -132,7 +139,4 @@ class Course
 
 ---
 
-### UML Quick Reference
-
-Visual Paradigm Class Diagram Tutorial <https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/>
 
