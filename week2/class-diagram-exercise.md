@@ -1,12 +1,12 @@
----
-title: UML Class Diagram Exercise
----
+## UML Class Diagram Exercise
 
 Draw this diagram on paper.
 
 Do your own work & please *do not* look at your neighbor's work.
 
-### 1. Draw a UML class diagram of the code below
+---
+
+### 1. Draw a UML Class Diagram of the code below
 
 Include in your diagram:
 - attributes, methods, and data types
