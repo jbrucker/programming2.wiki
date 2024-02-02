@@ -1,8 +1,17 @@
-## UML Class Diagram Exercise
+---
+title: UML Class Diagram Exercise
+---
 
 Draw this diagram on paper.
 
 Do your own work & please *do not* look at your neighbor's work.
+
+Class Diagram Quick Reference: <https://www.uml-diagrams.org/class-diagrams-overview.html>, but try to draw the diagram from memory.
+
+Hints:
+- don't close boxes until *after* you write the contents
+- leave a bit of space in the middle box
+- don't try to make it beautiful
 
 ---
 
