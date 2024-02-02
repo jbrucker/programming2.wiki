@@ -1,4 +1,4 @@
-## Design Patterns Required in This Course
+## Design Patterns in This Course
 
 For each design pattern, you should know:
 
@@ -6,7 +6,7 @@ For each design pattern, you should know:
 - the *forces* or *intent* of the design problem
 - how the pattern solves the design problem (the forces or intent)
 - names of the parts of the design pattern
-- UML class diagram of the Structure for the Pattern
+- UML class diagram of the structure for the Pattern. Be able to draw this from memory.
 - how to implement it in Python, for a real application
 - be able to write a one or two sentence description of the purpose
 of the pattern and what it does.  For example:
