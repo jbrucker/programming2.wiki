@@ -82,7 +82,7 @@ README.md          embed a UML class diagram in README
    1.2346E-05
    x = 1234567890
    print(f"{x:.5g}")
-   1.2346e+0.9
+   1.2346e+09
    ```
    Please don't be a *script kiddy* (someone who uses code without understanding). Experiment, read the docs, and choose the output format intelligently.
 
