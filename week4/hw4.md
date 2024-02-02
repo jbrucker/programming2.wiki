@@ -1,12 +1,12 @@
-## Homework: Length Converter with Console UI
+## Week 4 Homework: Length Converter with Console UI
 
 Write a length converter that converts between different length units.
 
 Write a console UI that prompts the user for "from" and "to" values, 
 like this:
 ```
-Please input a quantity and unit.
 Type "help" for list of units, "quit" to quit.
+Please input a quantity and unit.
 
 Convert from: 4 meter
 Convert to:   foot
@@ -29,18 +29,18 @@ Convert to:   km
 5 wa = 0.0100 kilometer
 ```
 
-### Input/output requirements
+### Input/output Requirements
 
 - ignore case of letters
-- accept full unit name or standard abbreviation (km for kilometer)
+- accept full unit name or standard abbreviation (km or kilometer for kilometer)
 - output values should include reasonable precision but be readable (not 0.00000123123123123).  For very large and very small values use scientific notation. See hint below.
 
-### Converter requirements
+### Converter Requirements
 
 - include at least 5 metric units, 2 Thai units, and 2 other units
 
 
-### Design & Implementation Requirement
+### Design & Implementation Requirements
 
 1. Use separate classes for:
    - user interface (`ConverterUI`)
@@ -59,8 +59,8 @@ Your project should have at least these files:
 ```
 converter.py
 converter_app.py
-converter_ui.py
-README.md       embed a UML class diagram in README
+converter_cui.py "cui" means "console UI"
+README.md        embed a UML class diagram in README
 ```
 
 ### Programming Hints
