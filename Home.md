@@ -1,14 +1,7 @@
-## Week 1
+## Graphics
 
-Programming exercise: [Money class](money)    
-Lab & Homework: Digital Wallet 
+[[index graphics|Intro to Graphical User Interfaces]] including links to Aj. Chaiporn's lectures
 
-## Week 3
-
-
-## Week 4
-
-[Homework 4: Distance Converter](hw4.md)
-
+[[tkinter basics|Tkinter Basics]]
 
 
