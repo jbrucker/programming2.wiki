@@ -1,6 +1,4 @@
----
-title: Graphic and Graphical User Interfaces
----
+## Graphic and Graphical User Interfaces
 
 - Presentation: [Intro to Graphics and Tkinter](graphics-intro.pdf) and my [Tkinter summary](tkinter) 
 

@@ -1,24 +1,23 @@
----
-title: Tkinter Basics
----
-
+## Tkinter Basics
 
 ## Elements of a Graphical Interface Framework
 
 - [Window](#window) that is shown on screen
-  - has title, menu bar
+  - has a title and menu bar
   - set-able attributes such as size, background color or image
-  - includes a Container for content
+  - includes a Container for content (other components)
   - `tkinter.Tk` and `TopLevel` are windows.
 
-- [Container](#containers) that holds other components
+- [Container](#containers) holds other components
   - a Container is a kind of Component that holds other components.
+  - each Container can have its own layout and own properties
   - use Containers to group and layout a subset of the components separately, to simplify building a UI
   - Tkinter containers: `Frame`, `SplitPane`, ...
 
 - [Components](#components) for items you can show in a window
-  - Label, Button, Input Field, Radio Button, Checkbox, Combobox, Text Area
+  - Label, Button, Input Field (Entry), RadioButton, Checkbox, Combobox, Text (multiline text input)
   - Components have a uniform set of attributes: height, width, background color, foreground color, padding
+  - some components also have *specific* attributes, such as which RadioButton is selected
 
 - [Layouts](#layouts) to manage positioning and sizing of components
   - Tkinter calls them "Geometry Managers" and the functionality is exposed via the components (as you'll see).
@@ -26,13 +25,15 @@ title: Tkinter Basics
 
 - [Events and Event Handlers](#event-handling)
   - the framework defines different kinds of **events**, such as mouse click
-  - you (application programmer) write code that should be run when one of these events occur, called **event handlers** or "callbacks".
+  - application programmer (you) write code that is run when one of these events occur, called **event handlers** or "callbacks".
+  - to connect an Event Handler to a component use the `bind` method. Some components also have a `command=` parameter for a specific type of event.
   - event sources: user action, operating system, or code
 
 - Event Loop
   - code provided by the framework that listens for events and dispatches events to event handlers
 
----------------------------------------------------------
+---
+
 ## Window
 
 In Tkinter the top-level window is `tkinter.Tk` (a class).  There should only be one per application.
@@ -48,19 +49,21 @@ root.title("Components Practice")
 
 * Messagebox
 * Open File Dialog
-* Yes/No Dialog
-* OK/Cancel Dialog
+* Yes/No Dialog (`messagebox.askyesno`)
+* OK/Cancel Dialog (`messagebox.askyesnocancel`)
 
-See: [Pythontutor/tkinter](https://www.pythontutor.net/tkinter/)
+See: [Pythontutor/tkinter](https://www.pythontutor.net/tkinter/) for details.
 
 Message box:
 ```python
 import tkinter.messagebox
 
-# information message
+# information
 messagebox.showinfo("Confirmation", "Your response successfully submitted")
-# error messag
-messagebox.showinfo("Error Title", "Your response could not be submitted")
+# error
+messagebox.showerror("Error Title", "Your response could not be submitted")
+# warning
+messagebox.showwarning("Warning Title", "1 minute remaining")
 ```
 
 
