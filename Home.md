@@ -1,6 +1,6 @@
 ## Graphics
 
-[[index graphics|Intro to Graphical User Interfaces]] including links to Aj. Chaiporn's lectures
+(Intro to Graphical User Interfaces)[index graphics] including links to Aj. Chaiporn's lectures
 
 [[tkinter basics|Tkinter Basics]]
 
